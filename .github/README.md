@@ -1,4 +1,4 @@
-# DESIGN.md — Agent-Ready Brand System Template
+# DESIGN.md — Agent-Ready Brand Guidance Template
 
 **A production-tested template for giving AI coding agents a consistent brand system to work from.**
 
@@ -30,24 +30,26 @@ This template gives you the full 9-section structure with:
 | ✅ Responsive breakpoints (documented) | ❌ CMS integration (WordPress, WooCommerce, WPBakery, ACF) |
 | ✅ Do's and Don'ts with compliance hooks | ❌ Dynamic data (menus, product catalogs, user state) |
 | ✅ Agent Prompt Guide for consistent output | ❌ JavaScript behavior and interactions |
+| ✅ Agent Style Guide inputs for alignment | ❌ Brand System, Branding, Design, Brand Architecture, Brand Strategy |
 
-**Honest assessment:** `DESIGN.md` covers approximately 30–40% of what a complete production page needs. It is a design token and component specification — not a full page architecture. Agent output should be treated as a first draft that a developer reviews and integrates, not a finished page ready to publish.
+**Honest assessment:** `DESIGN.md` covers approximately 30–40% of what a complete production page needs. It is a design token and component specification — not a full page or brand architecture, or design style director. Agent output should be treated as a first draft that a developer or designer reviews and integrates, not a finished page ready to publish.
 
 ---
 
 ## Best Use Cases
 
-- **Greenfield static HTML/CSS pages** — Claude Code reads this file and generates on-brand pages without re-briefing every session
-- **AI-assisted landing page drafts** — generate structure and styling, developer finalizes and integrates
-- **QR code product landing pages** — on a clean builder like Elementor/Hello Theme, this file produces consistent results
-- **Developer CSS token reference** — hand alongside Figma layouts as the definitive production value reference
-- **Claude Code prompt anchor** — consistent brand copy, component patterns, and page structure across sessions
+- **Greenfield static HTML/CSS pages** — Coding agent reads this file aligns requests for generating basic on-brand pages without re-briefing every session
+- **AI-assisted landing page drafts** — generate aligned brand structure and styling draft, developer, designer finalizes and integrates
+- **QR code product landing pages** — on a clean builder like Elementor without a heavily styled theme, this file produces consistent results with typography, colors, spacing.
+- **Developer CSS token reference** — hand alongside Figma or other design program layouts as the definitive alignment production value reference
+- **Coding Agent prompt anchor** — consistent brand copy, component patterns, and page structure across sessions
+- **Speeds up workflows - saves token costs** - provides alignment for agents to generate visualization drafts of website pages or corporate style proposals
 
 ## Not Recommended For
 
-- Replacing a developer on complex CMS builds (WordPress/Salient/WPBakery/Elementor)
-- Generating pages to publish directly without human QA
-- Replicating existing CMS site architecture — the agent cannot access your live theme files
+- Replacing a developer or a designer on complex CMS builds (WordPress/WPBakery/Elementor)
+- Generating pages to publish directly without human QA or oversight, especially in highly regulated business verticals
+- Replicating existing CMS site architecture — the agent cannot access your live theme files, and is incapable of "viewing" or "seeing" the page design
 - Regulated industry deployments where compliance copy accuracy is legally required (always human-review agent output)
 
 ---
@@ -78,7 +80,7 @@ Save as `DESIGN.md` (all caps) in the root of your project repository. Most AI c
 
 ### 5. Reference in Your Agent Prompt
 
-Start Claude Code sessions with:
+Start Agent Coding sessions with:
 ```
 Read DESIGN.md before generating any page output. Follow all component styles, 
 color tokens, and rules in Section 7 (Do's and Don'ts) exactly.
